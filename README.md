@@ -27,6 +27,16 @@ Works with **Cursor**, **Claude Code**, **OpenAI Codex**, **OpenCode**, **ChatGP
       <sub><strong>3d-and-video-prompt-keywords</strong> — 2D-in-real-world POV multi-shot reel</sub>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/named-styles-showcase.png" alt="Same rangefinder camera rendered in Risograph, Swiss, Grainy blur and Computer vision styles" width="360" /><br />
+      <sub><strong>named-design-styles</strong> — one subject, 4 copy-ready style prompts, and the vague words each one replaces</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/educational-reel-preview.gif" alt="Educational reel formats preview: keyword wipe and don't say X, say Y split screen" width="400" /><br />
+      <sub><strong>educational-reel-formats</strong> — before/after keyword wipe and 50/50 split-screen "don't say X, say Y" reels</sub>
+    </td>
+  </tr>
 </table>
 
 <details>
@@ -39,6 +49,10 @@ Works with **Cursor**, **Claude Code**, **OpenAI Codex**, **OpenCode**, **ChatGP
 <p align="center">
   <img src="assets/pov-reel-sheet.jpg" alt="5-shot nostalgia POV reel contact sheet" width="100%" /><br />
   <sub>5-shot hard-cut breakdown of the cel-shaded POV sunset reel with subtitles</sub>
+</p>
+<p align="center">
+  <img src="assets/educational-reel-sheet.png" alt="Educational reel formats keyframes: before, mid-wipe, all 10 on, split-screen explainer" width="100%" /><br />
+  <sub>Keyframe sheet: baseline draft with intro hook, mid-wipe at STEP 04 / 10, ALL 10 ON, and the split-screen style naming explainer</sub>
 </p>
 </details>
 
@@ -192,7 +206,10 @@ design-skills/
 │   ├── swiss-motion-preview.gif
 │   ├── swiss-motion-sheet.png
 │   ├── pov-reel-preview.gif
-│   └── pov-reel-sheet.jpg
+│   ├── pov-reel-sheet.jpg
+│   ├── named-styles-showcase.png
+│   ├── educational-reel-preview.gif
+│   └── educational-reel-sheet.png
 └── skills/
     ├── named-design-styles/SKILL.md
     ├── 3d-and-video-prompt-keywords/SKILL.md
