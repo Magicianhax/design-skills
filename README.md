@@ -2,11 +2,11 @@
 
 # Design Skills
 
-**Portable `SKILL.md` playbooks for graphic design styles, 3D/video prompting, Swiss motion reels, short-form explainer formats, and dark minimal UI.**
+**Portable `SKILL.md` playbooks for graphic design styles, 3D/video prompting, Swiss motion reels, and short-form explainer formats.**
 
 Works with **Cursor**, **Claude Code**, **OpenAI Codex**, **OpenCode**, **ChatGPT**, and any agent that reads `SKILL.md` folders.
 
-![Skills](https://img.shields.io/badge/skills-5-111111?style=flat-square)
+![Skills](https://img.shields.io/badge/skills-4-111111?style=flat-square)
 ![Format](https://img.shields.io/badge/format-SKILL.md-111111?style=flat-square)
 ![Compatible](https://img.shields.io/badge/agents-Cursor%20%7C%20Claude%20%7C%20Codex%20%7C%20OpenCode-111111?style=flat-square)
 
@@ -28,12 +28,6 @@ Works with **Cursor**, **Claude Code**, **OpenAI Codex**, **OpenCode**, **ChatGP
     </td>
   </tr>
 </table>
-
-<p align="center">
-  <img src="assets/radius-guide.png" alt="Dark minimal border-radius and nested layout rules card" width="49%" />
-  <img src="assets/type-guide.png" alt="Dark minimal typography scale and tracking reference card" width="49%" />
-</p>
-<p align="center"><sub><strong>dark-minimal-ui-rules</strong> — corner radius scale, nested radii, hairline borders, typography scale, tracking, and measure</sub></p>
 
 <details>
 <summary><strong>View full reel contact sheets</strong></summary>
@@ -62,7 +56,6 @@ A **skill** is a small folder containing a `SKILL.md` file (YAML `name` + `descr
 | **3D & video prompt keywords** | [`skills/3d-and-video-prompt-keywords`](skills/3d-and-video-prompt-keywords/SKILL.md) | 10 Three.js/WebGL rendering upgrades (IBL, PCSS, GTAO, flow-map water, volumetric god rays, bloom), cinema optics terms, and keyword-stacked vs. storyboarded prompt modes. | *"Upgrade this 3D scene prompt with technical rendering keywords—no shot list."* |
 | **Swiss motion breakdown** | [`skills/swiss-motion-breakdown`](skills/swiss-motion-breakdown/SKILL.md) | 11-beat 9:16 vertical Swiss/brutalist motion spec (`1080×1920`, `30fps`), corner HUD labels, expo-out easing (`1 - 2^-10t`), frame snapping, and resolution/margin checks. | *"Build a 9:16 product reveal reel following the Swiss motion breakdown."* |
 | **Educational reel formats** | [`skills/educational-reel-formats`](skills/educational-reel-formats/SKILL.md) | Two proven short-form vertical explainer templates: before/after keyword wipe upgrades and 50/50 split-screen *"don't say X, say Y"* style reels. | *"Script a 40-second keyword upgrade reel showing 10 prompt improvements."* |
-| **Dark minimal UI rules** | [`skills/dark-minimal-ui-rules`](skills/dark-minimal-ui-rules/SKILL.md) | Corner radius scale, nested radius formula (`outer − padding`), hairline borders, max 2 font families, tabular figures, tracking/line-height scale, measure (`60–75ch`), and palette discipline. | *"Critique this dashboard screenshot using dark minimal UI rules and keep our existing palette."* |
 
 ---
 
@@ -70,10 +63,10 @@ A **skill** is a small folder containing a `SKILL.md` file (YAML `name` + `descr
 
 ### Universal CLI (`npx skills`)
 
-Install all five skills in one command (works with Cursor, Claude Code, Codex, OpenCode, and other Agent Skills tools):
+Install all four skills in one command (works with Cursor, Claude Code, Codex, OpenCode, and other Agent Skills tools):
 
 ```bash
-# Install all 5 skills into the current project
+# Install all 4 skills into the current project
 npx skills add Magicianhax/design-skills
 
 # Install globally (available in every project)
@@ -178,7 +171,7 @@ ChatGPT web does not scan local `SKILL.md` folders directly. To use these skills
 
 #### Install a single skill with `curl`
 
-Replace `named-design-styles` with any skill folder name (`named-design-styles`, `3d-and-video-prompt-keywords`, `swiss-motion-breakdown`, `educational-reel-formats`, or `dark-minimal-ui-rules`):
+Replace `named-design-styles` with any skill folder name (`named-design-styles`, `3d-and-video-prompt-keywords`, `swiss-motion-breakdown`, or `educational-reel-formats`):
 
 ```bash
 SKILL="named-design-styles"
@@ -196,8 +189,6 @@ curl -fsSL "https://raw.githubusercontent.com/Magicianhax/design-skills/main/ski
 design-skills/
 ├── README.md
 ├── assets/
-│   ├── radius-guide.png
-│   ├── type-guide.png
 │   ├── swiss-motion-preview.gif
 │   ├── swiss-motion-sheet.png
 │   ├── pov-reel-preview.gif
@@ -206,8 +197,7 @@ design-skills/
     ├── named-design-styles/SKILL.md
     ├── 3d-and-video-prompt-keywords/SKILL.md
     ├── swiss-motion-breakdown/SKILL.md
-    ├── educational-reel-formats/SKILL.md
-    └── dark-minimal-ui-rules/SKILL.md
+    └── educational-reel-formats/SKILL.md
 ```
 
 ---
